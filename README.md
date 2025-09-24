@@ -1,5 +1,9 @@
-# https-web.dio.me-lab-criando-um-jogo-do-detona-ralph
-dio jogo detona ralph
+Criando um jogo inspirado em Detona Ralph (versão simples) com JavaScript 🎮
+
+Vou te passar um arquivo único (HTML + CSS + JS) pronto para abrir no navegador. É uma versão simples e original  inspirada na ideia: um personagem “Ralph-like” que corre, pula e coleta itens enquanto evita obstáculos. Usei só formas e cores para não depender de assets externos — fácil de ler, entender e modificar.
+
+Salve como detona-ralph.html e abra no navegador.
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -406,4 +410,27 @@ dio jogo detona ralph
 </body>
 </html>
 
+O que o jogo faz
+
+Personagem controla-se com ← → (ou A / D). Espaço para pular.
+
+Colete itens (pequenos blocos amarelos) para aumentar o score.
+
+Evite inimigos (retângulos roxos). Colisão causa perda de vida.
+
+Pontuação aumenta o nível automaticamente; inimigos e geração aceleram.
+
+Mensagens de menu, início e fim com opção de reiniciar (R).
+
+Como personalizar (sugestões)
+
+Trocar cores: altere as variáveis CSS no :root.
+
+Ajustar dificuldade: modifique spawnLogic() — taxas e limites.
+
+Trocar aparência do jogador: desenhe imagens ou sprites no lugar do roundRect.
+
+Adicionar pontuação alta persistente: use localStorage.
+
+Incluir animações de sprite: substitua o desenho de retângulos por frames de imagem.
 
